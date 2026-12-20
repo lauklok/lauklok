@@ -1,16 +1,15 @@
-## Hi there 👋
+<img align="right" width="380" src="RIGHT_IMAGE_URL" alt="Right Image">
 
-<!--
-**lauklok/lauklok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>hello bro</b>
+  <br><br>
+  <b>hey bro</b>
+  <br><br>
+  <b>hi bro</b>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br clear="right"/>
+<br>
+
