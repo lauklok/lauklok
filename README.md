@@ -6,7 +6,7 @@
 <p align="center">
   <b>send some gimmicks</b>
   <br><br>
-  <b>(https://lauashtes.straw.page)</b>
+  <b>https://lauashtes.straw.page</b>
   <br><br>
   <b>dc - intotheoven </b>
 </p>
