@@ -4,9 +4,9 @@
 </p>
 
 <p align="center">
-  <b>hello bro</b>
+  <b>send some gimmicks</b>
   <br><br>
-  <b>hey bro</b>
+  <b>(https://lauashtes.straw.page)</b>
   <br><br>
-  <b>hi bro</b>
+  <b>dc - intotheoven </b>
 </p>
